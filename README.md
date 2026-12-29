@@ -153,13 +153,10 @@ curl.exe -X POST "http://127.0.0.1:1018/save_employee" `
 
 ```json
 {
-  "message": "Employee saved successfully",
-  "employee": {
     "emp_id": 1,
     "name": "Alice",
     "salary": 85000.0,
     "location": "Chennai"
-  }
 }
 ```
 
