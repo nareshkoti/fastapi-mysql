@@ -122,8 +122,6 @@ Once running, explore and test the API directly in your browser:
 
 | Method | Endpoint | Description |
 | :--- | :--- | :--- |
-| `GET` | `/wish/{name}` | Returns a personalized welcome message using a path parameter. |
-| `POST` | `/employee?empName=Alice` | Looks up a hardcoded sample employee by query parameter. |
 | `POST` | `/save_employee` | Validates JSON via `EmployeeCreate`, saves to MySQL, and returns the record with `emp_id`. |
 
 ---
