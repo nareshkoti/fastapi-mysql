@@ -125,28 +125,9 @@ Once running, explore and test the API directly in your browser:
 | `POST` | `/save_employee` | Validates JSON via `EmployeeCreate`, saves to MySQL, and returns the record with `emp_id`. |
 
 ---
-
-### 1. Greeting Endpoint
-
-**`GET /wish/{name}`** — Returns a personalized welcome message.
-
-```powershell
-curl.exe http://127.0.0.1:1018/wish/Alice
-```
-
 ---
 
-### 2. Get Sample Employee
-
-**`POST /employee?empName=Alice`** — Looks up a hardcoded sample employee by query parameter.
-
-```powershell
-curl.exe -X POST "http://127.0.0.1:1018/employee?empName=Alice"
-```
-
----
-
-### 3. Save Employee to MySQL
+### 1. Save Employee to MySQL
 
 **`POST /save_employee`** — Validates incoming JSON data via `EmployeeCreate`, saves the record to MySQL using a pooled database session, and returns the created record with its auto-generated `emp_id`.
 
